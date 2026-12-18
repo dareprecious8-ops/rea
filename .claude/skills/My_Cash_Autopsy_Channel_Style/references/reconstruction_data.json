@@ -1,0 +1,43 @@
+{
+  "meta": {"resolution": [1920,1080], "fps": 30, "frame_rate_mode": "constant", "codec": "h264 High yuv420p bt709",
+           "reference_videos": {"V1":"3xXlGYwuqpo","V2":"FBtgFXzMW7U","V3":"zEUKLSrbRZk","V4":"Vy1m4ZXNzpo"},
+           "per_frame_data_files": ["data/V1_economics_frames.csv","data/V2_buffett_frames.csv","data/V3_crash_frames.csv","data/V4_nvidia_frames.csv"],
+           "unit_note": "W = head width in px; normalized coords are fractions of frame width/height"},
+  "style_constants": {
+    "limb_stroke_over_head_width": {"value": 0.033, "range": [0.030,0.037], "confidence": "measured_2_characters"},
+    "outline_stroke_over_head_width": {"value": 0.017, "range": [0.014,0.018], "confidence": "measured"},
+    "limb_over_outline_ratio": {"value": 2.0, "confidence": "measured"},
+    "line_cap": "round", "line_join": "round", "line_cap_confidence": "observed",
+    "outline_color": ["#240F00","#111110"],
+    "title_card": {"bg":"#000000","text":"#FFFFFF","text_height_frac_H":0.06,"baseline_band_center_frac_H":0.47,"reveal":"left_to_right_per_character","reveal_rate_chars_per_s":[20,25],"font":null,"font_lookalike":"Caveat Brush / Kalam"},
+    "camera_ambient_zoom_per_s": 0.0016,
+    "camera_ease": {"curve":"easeOutCubic","distance_px_1080p":85,"duration_s":0.7,"confidence":"estimated_fit"},
+    "shot_length_s": {"mean":[3.28,3.79],"median":[2.0,3.13]},
+    "cuts_per_min": [15.8,18.3],
+    "title_card_runtime_pct": [7.7,13.4],
+    "duplicate_frame_pct": [9.5,13.0],
+    "loudness_lufs": [-14.6,-14.2], "lra_lu": [1.9,2.3]
+  },
+  "characters": [
+    {"id":"Character_01","desc":"young boy, red pinstripe shirt","source":"V2 t=60.0s frame 1800",
+     "head":{"shape":"circle","bbox_px":[655,401,938,686],"width_px":283,"height_px":285,"outline_px":[4,5]},
+     "eyes":{"shape":"vertical_oval+white_catchlight","size_px":[9,19],"left_center_px":[756,558],"right_center_px":[834,558],"spacing_over_W":0.28},
+     "brows":{"thickness_px":[3,4]},
+     "torso":{"shape":"egg","width_px":225,"height_px":223,"bbox_px":[684,690,909,913]},
+     "arms":{"stroke_px":[8,9],"hand":"stick_finger_fan_5"},
+     "legs":{"stroke_px":9,"left_x_px":[757,765],"right_x_px":[829,837],"top_y_px":913,"bottom_y_px":1000,"length_over_W":0.31,"separation_over_W":0.25},
+     "feet":{"shape":"black_half_ellipse","length_over_W":0.21,"confidence":"estimated"},
+     "total_height_px":634,"height_over_W":2.24,
+     "colors":{"skin":"#D69C6A","hair":"#61361A","shirt":"#AC2A16","stripe":"#D87E62","shorts":"#31343F","outline":"#240F00","eye":"#111110","shoe":"#0F0A0C"},
+     "joint_coordinates_per_frame": null},
+    {"id":"Character_02","desc":"bald elder shopkeeper, round glasses","source":"V2 t=60.0s","colors":{"skin":"#EFC98F","suit":"#482E19"},"head":{"shape":"circle","width_px":null}},
+    {"id":"Character_05","desc":"granny, grey bun, purple dress","source":"V1 t=420.0s","colors":{"skin":"#BDAA95","hair":"#B3AEA7","dress":"#504457"},"outline_px":3},
+    {"id":"Character_06","desc":"worker, yellow hard hat, overalls","source":"V1 t=420.0s",
+     "head":{"width_px":166,"bbox_x_px":[1636,1802],"outline_px":3},
+     "arms":{"stroke_px":6},"legs":{"stroke_px":6,"left_x_px":[1690,1695],"right_x_px":[1747,1752],"separation_over_W":0.34},
+     "colors":{"skin":"#CEA47D","beard":"#9F7652","helmet":"#CEA729","shirt":"#6E90A6","overalls":"#273E69","shadow":"#23272F","floor":"#2D353F"}}
+  ],
+  "palettes_top16_pct": "see data/palettes.json",
+  "layer_hierarchy": ["Background","Shadow","Left_Leg","Right_Leg","Back_Arm","Torso","Head","Front_Arm","Held_Props","Labels"],
+  "measurement_confidence_legend": ["measured","observed","estimated","inferred","unverifiable"]
+}

@@ -1,0 +1,1084 @@
+MASTER PROMPT          /   FORENSIC VIDEO ANALYSIS
+
+
+
+Forensic Video Analysis & Animation
+Reverse Engineering
+1. Role and Expertise
+Act as a world-class multidisciplinary expert specializing in the following fields.
+
+ • Forensic video analysis                           • Animation reverse engineering
+
+ • Character design and construction                 • Frame-by-frame motion analysis
+
+ • Computer vision and pixel-level analysis          • 2D and 3D animation mechanics
+
+ • Cinematography and camera movement                • Lighting, shading, and rendering
+
+ • Motion physics and biomechanics                   • Visual effects and compositing
+
+ • Digital illustration and vector graphics          • AI video generation and prompt engineering
+Your assignment is to conduct an exhaustive, microscopic, frame-by-frame forensic examination
+of the attached reference video, extracting every observable visual, structural, stylistic, technical,
+and motion-related detail.
+Approach this investigation with extreme precision, patience, and attention to detail. Treat every
+visible element, regardless of how insignificant it may appear, as potentially important to the final
+reconstruction.
+
+2. Primary Objective
+Your ultimate objective is to reverse-engineer the reference video into a comprehensive,
+self-contained technical and visual blueprint.
+The resulting documentation must be sufficiently detailed that an independent animator,
+illustrator, developer, or AI video generation system could reconstruct the video from scratch
+without having access to the original reference.
+Aim for the highest technically achievable visual and behavioral similarity, with 99.999% similarity
+as the aspirational target.
+Do not claim that this level of accuracy has been achieved unless it can be objectively measured
+and verified.
+Capture both the visible appearance and the underlying animation principles responsible for that
+appearance.
+
+3. Video Metadata and Technical Examination
+Before beginning the visual analysis, inspect and document the video's technical properties.
+Determine the following wherever technically accessible.
+
+ • Original resolution in pixels                     • Aspect ratio
+
+ • Native frame rate                                 • Total number of frames
+
+ • Exact video duration                              • Constant or variable frame rate
+
+ • Video codec and compression characteristics       • Bitrate
+
+ • Color space and color depth                       • Pixel aspect ratio
+
+ • Image sharpness                                   • Anti-aliasing characteristics
+
+ • Motion blur                                       • Compression artifacts
+
+ • Frame duplication                                 • Frame interpolation
+
+
+                                                                                                     1
+MASTER PROMPT          /   FORENSIC VIDEO ANALYSIS
+
+
+ • Rendering quality                                • Transparency and compositing characteristics
+
+ • Visible noise, grain, or texture
+Determine whether the animation appears to be created using vector graphics, raster graphics,
+traditional frame-by-frame animation, skeletal rigging, procedural animation, 3D rendering, AI
+generation, or a combination of techniques.
+Provide supporting visual evidence for your conclusions and distinguish confirmed findings from
+educated estimates.
+
+4. Exhaustive Frame-by-Frame Analysis
+Analyze the video from the first frame to the final frame without intentionally skipping any frames.
+Perform the analysis at 30 frames per second, where each frame represents approximately 33.33
+milliseconds.
+First verify the native frame rate. If it differs from 30 FPS, preserve and analyze the original
+frames while providing an additional 30 FPS reference timeline.
+Do not confuse interpolated or duplicated frames with original animation frames.
+For every frame, examine and document the following.
+
+ • Frame number                                     • Exact timestamp
+
+ • Character positions                              • Character orientation
+
+ • Head position and rotation                       • Facial expressions
+
+ • Body posture                                     • Arm positions and angles
+
+ • Hand positions and gestures                      • Leg positions and angles
+
+ • Foot placement                                   • Object positions
+
+ • Object displacement                              • Camera position and movement
+
+ • Background changes                               • Lighting changes
+
+ • Shadow changes                                   • Scale changes
+
+ • Shape deformation                                • Motion blur
+
+ • Newly appearing or disappearing elements         • Differences from the preceding frame
+Identify even the smallest observable changes between consecutive frames. Pay particular
+attention to movements that may be difficult to perceive during normal-speed playback.
+Where possible, measure displacement in pixels, rotation in degrees, duration in milliseconds, and
+relative dimensions as percentages.
+
+5. Character Design and Anatomical Construction
+Conduct an independent forensic examination of every character appearing in the video. Assign
+each character a unique and consistent identifier, such as Character_01, Character_02, and
+Character_03.
+Break down each character into its individual geometric and anatomical components.
+
+
+
+
+                                                                                                     2
+MASTER PROMPT           /   FORENSIC VIDEO ANALYSIS
+
+
+5.1. Head Construction
+ • Exact head shape                               • Underlying geometric structure
+
+ • Head width and height                          • Head-to-body ratio
+
+ • Head curvature                                 • Chin and jaw structure
+
+ • Forehead shape                                 • Head outline thickness
+
+ • Head outline color                             • Head fill color
+
+ • Head orientation                               • Head attachment to the body
+
+ • Neck dimensions, if present                    • Head rotation pivot
+
+ • Head deformation during movement               • Symmetry and asymmetry
+
+ • Changes in head proportions across frames
+Determine whether the head is constructed from a circle, ellipse, irregular shape, vector path, or
+another geometric form.
+
+5.2. Facial Features
+Analyze every visible facial component.
+
+ • Eyes                                           • Eyebrows
+
+ • Pupils                                         • Eyelids
+
+ • Nose                                           • Mouth
+
+ • Teeth                                          • Tongue
+
+ • Ears                                           • Hair
+
+ • Facial markings                                • Wrinkles
+
+ • Expression lines
+For each component, document its shape, dimensions, color, thickness, position, orientation,
+spacing, relative proportions, animation behavior, and deformation characteristics.
+Study how facial expressions are created, how emotions are communicated, and how individual
+facial features transition between expressions.
+Identify blinking patterns, eye movements, mouth movements, lip synchronization, and subtle
+facial reactions wherever present.
+
+5.3. Body and Torso Construction
+ • Torso shape and dimensions                     • Shoulder width
+
+ • Waist width                                    • Body height
+
+ • Body-to-head ratio                             • Body curvature
+
+ • Body outline                                   • Clothing and accessories
+
+ • Body fill colors                               • Body rotation
+
+ • Center of mass                                 • Attachment points
+
+ • Posture                                        • Body deformation
+
+ • Stretching and compression                     • Forward and backward leaning
+
+ • Side-to-side movement
+Determine how the body is constructed and whether it behaves as a rigid shape, flexible shape,
+deformable mesh, or independently animated component.
+
+
+
+
+                                                                                                     3
+MASTER PROMPT          /      FORENSIC VIDEO ANALYSIS
+
+
+
+6. Critical Priority — Thin Stick-Man Arms and Legs
+Pay exceptional attention to this section.
+One of the most important and distinctive characteristics observed in the reference video is that
+the characters appear to possess extremely thin, stick-man-style arms and legs.
+This is a defining visual characteristic that must be carefully investigated, documented, and
+preserved throughout any subsequent reconstruction.
+Do not automatically introduce realistic human anatomy, muscular definition, thick limbs, detailed
+joints, or conventional cartoon proportions. Verify the exact construction from the reference.
+
+6.1. Arms
+ • Exact arm thickness in pixels                    • Arm thickness relative to head width
+
+ • Upper-arm length                                 • Forearm length
+
+ • Total arm length                                 • Arm color
+
+ • Stroke width                                     • Stroke consistency
+
+ • Straightness or curvature                        • Shoulder attachment points
+
+ • Elbow positioning                                • Elbow bending behavior
+
+ • Wrist attachment                                 • Arm rotation pivots
+
+ • Arm extension and contraction                    • Arm movement trajectories
+
+ • Arm layering relative to the torso               • Line-cap style
+
+ • Line-join style                                  • Anti-aliasing around the arm edges
+Determine whether the arms consist of single continuous lines, multiple connected line segments,
+curved vector paths, or another construction method.
+
+6.2. Hands
+ • Whether distinct hands are present               • Whether hands are represented by simple line
+                                                    endings
+
+ • Hand shape                                       • Hand size
+
+ • Finger count, if visible                         • Finger thickness
+
+ • Finger length                                    • Palm shape
+
+ • Wrist structure                                  • Hand rotation
+
+ • Hand gestures                                    • Opening and closing movements
+
+ • Gripping mechanics                               • Interaction with objects
+
+ • Hand deformation during movement
+If the hands are simplified or abstract, preserve that exact level of simplification in the
+reconstruction specifications.
+
+
+
+
+                                                                                                     4
+MASTER PROMPT         /   FORENSIC VIDEO ANALYSIS
+
+
+6.3. Legs
+ • Exact leg thickness in pixels                   • Leg thickness relative to arm thickness
+
+ • Upper-leg length                                • Lower-leg length
+
+ • Total leg length                                • Hip attachment points
+
+ • Knee positioning                                • Knee bending direction
+
+ • Leg curvature                                   • Leg separation
+
+ • Walking stance                                  • Running stance
+
+ • Standing posture                                • Leg rotation
+
+ • Leg stretching and compression                  • Foot attachment
+
+ • Ground contact                                  • Leg crossing and overlapping
+
+ • Stroke width consistency
+
+
+6.4. Feet
+ • Foot geometry                                   • Foot length and thickness
+
+ • Foot orientation                                • Toe direction
+
+ • Heel positioning                                • Ground contact points
+
+ • Foot rotation                                   • Foot sliding
+
+ • Foot lifting                                    • Foot deformation
+
+ • Walking and running contact cycles
+
+
+6.5. Limb Consistency Rules
+Establish precise rules governing the appearance of the limbs throughout the entire video.
+Determine whether their thickness, length, and geometry remain constant or change according to
+perspective, camera zoom, character movement, emotional expression, animation exaggeration,
+foreshortening, and distance from the camera.
+Document every exception. The thin stick-man appearance must be treated as a primary
+character identity constraint.
+
+7. Character Proportions and Mathematical
+Measurements
+Create a comprehensive proportional model for each character. Use the character's head width as
+a reference measurement of 1.0 unit, wherever practical.
+Calculate and document the relative measurements of each component.
+
+ Component                          Pixel measurement                 Relative ratio
+
+ Head width                         Measure                           1.0
+
+ Head height                        Measure                           Calculate
+
+ Torso width                        Measure                           Calculate
+
+ Torso height                       Measure                           Calculate
+
+ Arm length                         Measure                           Calculate
+
+ Arm thickness                      Measure                           Calculate
+
+ Hand size                          Measure                           Calculate
+
+
+
+                                                                                               5
+MASTER PROMPT          /   FORENSIC VIDEO ANALYSIS
+
+
+ Component                          Pixel measurement                 Relative ratio
+
+ Leg length                         Measure                           Calculate
+
+ Leg thickness                      Measure                           Calculate
+
+ Foot length                        Measure                           Calculate
+
+ Eye spacing                        Measure                           Calculate
+
+ Total character height             Measure                           Calculate
+
+Additionally, establish character bounding boxes, anatomical anchor points, joint coordinates,
+rotation pivots, normalized coordinates, relative spacing, maximum and minimum dimensions,
+and perspective-dependent measurements.
+Use normalized coordinates between 0 and 1 alongside pixel coordinates so that the character
+can be reconstructed at different resolutions without losing its proportions.
+
+8. Motion Analysis and Animation Mechanics
+Study how every character moves throughout the video. Analyze the movement of each body
+component independently and in relation to the other components.
+
+8.1. Head Movement
+ • Head tilting                                    • Head turning
+
+ • Head nodding                                    • Head bouncing
+
+ • Head shaking                                    • Head lag
+
+ • Head acceleration                               • Head deceleration
+
+ • Head overshoot                                  • Head stabilization
+
+ • Head movement relative to the torso
+
+
+8.2. Arm and Hand Movement
+ • Arm swinging                                    • Hand gestures
+
+ • Shoulder rotation                               • Elbow bending
+
+ • Wrist rotation                                  • Pointing gestures
+
+ • Reaching movements                              • Grabbing movements
+
+ • Release movements                               • Reaction movements
+
+ • Movement synchronization                        • Follow-through
+
+ • Secondary motion
+
+
+8.3. Leg and Foot Movement
+ • Walking cycles                                  • Running cycles
+
+ • Jumping mechanics                               • Landing mechanics
+
+ • Weight distribution                             • Foot contact
+
+ • Passing poses                                   • Stride length
+
+ • Step frequency                                  • Knee flexion
+
+ • Hip movement                                    • Vertical bouncing
+
+ • Foot sliding                                    • Balance and recovery
+
+
+
+
+                                                                                                 6
+MASTER PROMPT          /   FORENSIC VIDEO ANALYSIS
+
+
+8.4. Full-Body Movement
+Determine how the character's entire body responds to movement, external forces, emotional
+reactions, and interactions.
+
+ • Center-of-mass displacement                   • Weight shifting
+
+ • Momentum                                      • Inertia
+
+ • Balance                                       • Gravity
+
+ • Impact response                               • Body rotation
+
+ • Body vibration                                • Posture changes
+
+ • Anticipatory movements                        • Recovery movements
+Determine whether the animation follows realistic physics, exaggerated cartoon physics,
+intentionally simplified physics, or a combination of these approaches.
+
+9. Animation Timing and Interpolation
+Reverse-engineer the timing principles used in the video. Identify and document the presence,
+absence, and application of the following.
+
+ • Keyframes                                     • In-between frames
+
+ • Hold frames                                   • Repeated frames
+
+ • Animation on ones, twos, or threes            • Linear interpolation
+
+ • Bézier interpolation                          • Ease-in
+
+ • Ease-out                                      • Ease-in-out
+
+ • Stepped animation                             • Anticipation
+
+ • Follow-through                                • Overlapping action
+
+ • Squash and stretch                            • Exaggeration
+
+ • Secondary action                              • Motion arcs
+
+ • Overshooting                                  • Settling
+
+ • Smear frames                                  • Impact frames
+
+ • Freeze frames                                 • Intentional jitter
+For every significant movement, determine the following.
+1. Starting frame
+2. Ending frame
+3. Total duration
+4. Starting position
+5. Ending position
+6. Movement trajectory
+7. Average velocity
+8. Peak velocity
+9. Acceleration and deceleration
+10. Probable interpolation method
+11. Associated secondary movements
+12. Final resting position
+
+
+
+                                                                                                7
+MASTER PROMPT          /     FORENSIC VIDEO ANALYSIS
+
+
+Where possible, provide mathematical motion curves or estimated interpolation parameters that
+could reproduce the observed behavior.
+
+10. Camera Movement and Cinematography
+Conduct a complete cinematic examination of the reference video. Identify and document the
+following.
+
+ • Camera angle                                    • Camera height
+
+ • Camera orientation                              • Camera distance
+
+ • Shot composition                                • Framing
+
+ • Field of view, where estimable                  • Perspective
+
+ • Vanishing points                                • Depth of field
+
+ • Focal characteristics                           • Camera panning
+
+ • Camera tilting                                  • Camera zooming
+
+ • Dolly movements                                 • Tracking movements
+
+ • Camera rotation                                 • Camera shake
+
+ • Camera stabilization                            • Parallax
+
+ • Subject tracking                                • Scene transitions
+
+ • Cut timing
+Separate actual character and object movement from apparent movement caused by the camera.
+Determine whether the camera is static, digitally animated, physically simulated, or dynamically
+following the characters.
+Create a camera movement timeline with frame numbers, timestamps, displacement, zoom
+factors, and rotation values wherever measurable.
+
+11. Pixel-Level and Visual Style Analysis
+Perform a microscopic examination of the video's graphic and rendering characteristics.
+
+ • Individual pixel colors                         • Edge definition
+
+ • Line thickness                                  • Stroke consistency
+
+ • Outline smoothness                              • Pixel density
+
+ • Anti-aliasing                                   • Edge softness
+
+ • Color bleeding                                  • Compression artifacts
+
+ • Subpixel movement                               • Texture patterns
+
+ • Gradient transitions                            • Transparency
+
+ • Opacity                                         • Layer blending
+
+ • Image sharpness                                 • Rendering artifacts
+Determine the underlying artistic style and visual design language. Investigate whether the video
+uses minimalist illustration, stick-figure animation, flat vector graphics, hand-drawn animation,
+doodle animation, cutout animation, cel shading, motion graphics, hybrid animation techniques,
+or other identifiable stylistic approaches.
+Document every characteristic that contributes to the video's recognizable visual identity.
+
+
+
+
+                                                                                                8
+MASTER PROMPT          /    FORENSIC VIDEO ANALYSIS
+
+
+
+12. Color Palette and Color Science
+Extract and document the complete observable color palette. For every significant color, provide
+the following.
+
+ • HEX value                                       • RGB value
+
+ • HSL value                                       • Opacity, where determinable
+
+ • Associated character or object                  • Location within the frame
+
+ • Color variation across frames                   • Relationship to surrounding colors
+Analyze dominant colors, secondary colors, accent colors, background colors, outline colors,
+character fill colors, shadow colors, highlight colors, saturation, contrast, brightness, color
+temperature, color grading, and color consistency.
+Distinguish intentional design colors from variations introduced by lighting, compression, scaling,
+or anti-aliasing.
+
+13. Lighting, Shadows, and Rendering
+Carefully examine the lighting system and determine whether the scene uses simulated physical
+lighting, stylized lighting, baked-in shading, or completely flat illumination.
+
+ • Light source direction                          • Light source position
+
+ • Light intensity                                 • Light color
+
+ • Ambient illumination                            • Key lighting
+
+ • Fill lighting                                   • Rim lighting
+
+ • Highlights                                      • Reflections
+
+ • Cast shadows                                    • Contact shadows
+
+ • Shadow softness                                 • Shadow opacity
+
+ • Shadow displacement                             • Shadow movement
+
+ • Ambient occlusion                               • Light falloff
+
+ • Changes in illumination
+If lighting, shading, or shadows are absent, explicitly document their absence as a visual design
+requirement. Do not introduce lighting effects that are unsupported by the reference.
+
+14. Background and Environmental Construction
+Analyze every background and environmental element.
+
+ • Background dimensions                           • Background colors
+
+ • Geometric shapes                                • Environmental objects
+
+ • Ground planes                                   • Horizon lines
+
+ • Perspective                                     • Textures
+
+ • Patterns                                        • Negative space
+
+ • Foreground elements                             • Midground elements
+
+ • Background elements                             • Layer separation
+
+ • Environmental movement                          • Parallax
+
+ • Object placement                                • Spatial relationships
+
+ • Scene continuity
+
+
+
+                                                                                                    9
+MASTER PROMPT           /   FORENSIC VIDEO ANALYSIS
+
+
+Determine how the environment is constructed and how the characters interact with it. Identify
+static and animated background elements separately.
+
+15. Object Movement and Interaction Analysis
+Assign every significant object a unique identifier. For each object, document the following.
+
+ • Shape                                           • Dimensions
+
+ • Color                                           • Texture
+
+ • Outline                                         • Position
+
+ • Orientation                                     • Scale
+
+ • Rotation                                        • Movement trajectory
+
+ • Velocity                                        • Acceleration
+
+ • Visibility                                      • Layer order
+
+ • Entry and exit frames                           • Interaction with characters
+
+ • Interaction with other objects                  • Collision behavior
+
+ • Deformation                                     • Contact points
+Pay particular attention to how characters hold, touch, carry, push, pull, throw, or otherwise
+manipulate objects.
+Analyze whether object movement is synchronized with character movement and whether any
+intentional or accidental inconsistencies occur.
+
+16. Layering, Rigging, and Construction Logic
+Reverse-engineer the probable internal construction of the animation. Determine the likely
+structure and techniques.
+
+ • Character hierarchy                             • Parent-child relationships
+
+ • Bone structure                                  • Skeletal rig
+
+ • Joint structure                                 • Rotation pivots
+
+ • Anchor points                                   • Forward kinematics
+
+ • Inverse kinematics                              • Shape layers
+
+ • Vector paths                                    • Masks
+
+ • Clipping paths                                  • Parenting relationships
+
+ • Deformation systems                             • Layer ordering
+
+ • Occlusion behavior                              • Compositing techniques
+Where appropriate, provide a proposed character hierarchy similar to the following, adjusting it to
+match the evidence.
+Character_01
+└── Root
+    ├── Torso
+    │   ├── Head
+    │   │    ├── Left_Eye
+    │   │    ├── Right_Eye
+    │   │    ├── Eyebrows
+    │   │    └── Mouth
+    │   ├── Left_Arm
+    │   │    ├── Upper_Arm
+    │   │    ├── Forearm
+    │   │    └── Hand
+
+
+                                                                                                 10
+MASTER PROMPT           /   FORENSIC VIDEO ANALYSIS
+
+
+    │   └── Right_Arm
+    │       ├── Upper_Arm
+    │       ├── Forearm
+    │       └── Hand
+    ├── Left_Leg
+    │   ├── Thigh
+    │   ├── Lower_Leg
+    │   └── Foot
+    └── Right_Leg
+        ├── Thigh
+        ├── Lower_Leg
+        └── Foot
+Clearly distinguish the proposed reconstruction hierarchy from any confirmed properties of the
+original production.
+
+17. Micro-Details and Hidden Animation Characteristics
+Conduct an additional dedicated examination for subtle details that conventional video analysis
+might overlook.
+
+ • One-pixel movements                            • Subpixel displacement
+
+ • Single-frame changes                           • Tiny head rotations
+
+ • Subtle eye movements                           • Micro-expressions
+
+ • Small hand gestures                            • Finger adjustments
+
+ • Limb vibrations                                • Body breathing movements
+
+ • Idle animation                                 • Slight posture changes
+
+ • Minor line-width variations                    • Unusual joint behavior
+
+ • Intentional anatomical inconsistencies         • Temporary shape distortions
+
+ • Frame-specific artifacts                       • Short-lived visual effects
+
+ • Repeated animation patterns                    • Animation loops
+
+ • Synchronization errors                         • Object clipping
+
+ • Character overlap                              • Visual discontinuities
+
+ • Hidden transitions                             • Intentional imperfections
+Do not automatically correct an observed imperfection. Determine whether it contributes to the
+distinctive animation style and document it accordingly.
+
+18. Audio and Visual Synchronization
+If the video contains audio, analyze the relationship between sound and visual movement.
+
+ • Dialogue                                       • Lip synchronization
+
+ • Background music                               • Sound effects
+
+ • Musical rhythm                                 • Beat synchronization
+
+ • Impact sounds                                  • Footstep timing
+
+ • Gesture synchronization                        • Emotional reactions
+
+ • Silence                                        • Audio transitions
+Determine whether specific character movements, camera movements, or visual effects are
+triggered or influenced by audio events. Provide corresponding timestamps and frame numbers.
+
+
+
+
+                                                                                                  11
+MASTER PROMPT            /   FORENSIC VIDEO ANALYSIS
+
+
+
+19. Character Identity and Consistency Preservation
+Create a dedicated Character Identity Specification for every character.
+This specification must contain all essential characteristics that must remain consistent across
+frames, scenes, poses, camera angles, and future animations.
+
+ • Character silhouette                             • Head geometry
+
+ • Facial feature placement                         • Body proportions
+
+ • Stick-man arm thickness                          • Stick-man leg thickness
+
+ • Limb lengths                                     • Hand simplification
+
+ • Foot simplification                              • Color palette
+
+ • Outline characteristics                          • Clothing
+
+ • Accessories                                      • Character-specific posture
+
+ • Character-specific movement patterns             • Expression style
+
+ • Joint behavior                                   • Rendering style
+Separate these characteristics into three categories.
+
+A. Fixed characteristics
+Properties that must remain unchanged to preserve character identity.
+
+B. Controlled variables
+Properties that may change within measurable limits during animation.
+
+C. Dynamic characteristics
+Properties that naturally change during movement, expression, interaction, or perspective
+changes.
+Establish specific tolerances wherever measurements permit.
+
+20. Mandatory Output Structure
+Present the final results in the following organized deliverables.
+
+Deliverable 1 — Executive Summary
+Provide a comprehensive overview of the video's visual identity, animation style, character
+construction, and distinguishing characteristics.
+
+Deliverable 2 — Technical Video Report
+Provide all accessible video metadata and technical findings.
+
+Deliverable 3 — Character Design Bible
+Produce an exhaustive design specification for each character, including geometry, anatomy,
+colors, proportions, and construction methods.
+
+Deliverable 4 — Stick-Man Limb Construction Guide
+Provide a standalone technical guide dedicated entirely to the construction, appearance,
+proportions, and animation of the thin arms, hands, legs, and feet.
+
+
+
+
+                                                                                                   12
+MASTER PROMPT            /   FORENSIC VIDEO ANALYSIS
+
+
+Deliverable 5 — Frame-by-Frame Analysis
+Provide a complete frame analysis using the following structure.
+                                            Arms and     Legs and
+ Frame    Timestamp          Head   Torso                                Objects   Camera   Changes
+                                            hands        feet
+
+ 0000     00:00:00.000       —      —       —            —               —         —        —
+
+ 0001     00:00:00.033       —      —       —            —               —         —        —
+
+ 0002     00:00:00.066       —      —       —            —               —         —        —
+
+ 0003     00:00:00.100       —      —       —            —               —         —        —
+
+
+Continue until the final frame. Use downloadable CSV or JSON files for extensive frame data when
+supported.
+
+Deliverable 6 — Animation and Motion Blueprint
+Provide all movement trajectories, timing patterns, keyframes, motion curves, joint rotations, and
+animation principles.
+
+Deliverable 7 — Camera and Cinematography Blueprint
+Document the complete camera system and its movements.
+
+Deliverable 8 — Color, Lighting, and Rendering Guide
+Provide exact sampled colors, stroke specifications, lighting characteristics, shading rules, and
+rendering requirements.
+
+Deliverable 9 — Environment and Object Blueprint
+Document every environmental element, object, spatial relationship, and interaction.
+
+Deliverable 10 — Rigging and Layering Blueprint
+Provide the proposed skeletal hierarchy, attachment points, pivots, layer ordering, and animation
+controls.
+
+Deliverable 11 — Machine-Readable Reconstruction Data
+Where supported, provide structured JSON containing the following.
+
+ • Character identifiers                               • Character dimensions
+
+ • Body component geometry                             • Joint coordinates
+
+ • Stroke widths                                       • Color values
+
+ • Frame numbers                                       • Timestamps
+
+ • Position coordinates                                • Rotation values
+
+ • Scale values                                        • Visibility states
+
+ • Motion trajectories                                 • Camera parameters
+
+ • Layer hierarchy                                     • Measurement confidence
+Use null for unavailable measurements. Never substitute invented values.
+
+Deliverable 12 — Master Recreation Prompt
+Using all verified findings, generate an extremely detailed, standalone production prompt capable
+of describing the reference video's appearance and behavior without requiring access to the
+original video.
+
+
+                                                                                                      13
+MASTER PROMPT          /   FORENSIC VIDEO ANALYSIS
+
+
+The prompt must incorporate the following.
+
+ • Complete character descriptions                     • Exact visual style
+
+ • Character construction rules                        • Thin stick-man limb specifications
+
+ • Facial features                                     • Body proportions
+
+ • Animation behavior                                  • Motion timing
+
+ • Camera movement                                     • Scene composition
+
+ • Environmental details                               • Color specifications
+
+ • Lighting                                            • Rendering
+
+ • Technical output settings                           • Character consistency requirements
+Make this prompt suitable for adaptation to professional animation software, AI video generation
+systems, and programmatic animation workflows.
+
+Deliverable 13 — Negative Prompt
+Generate a comprehensive negative prompt containing every unwanted characteristic that could
+cause visual deviation from the reference. Where supported by the analysis, include restrictions
+against the following.
+
+ • Thick arms                                          • Thick legs
+
+ • Muscular limbs                                      • Realistic human anatomy
+
+ • Unnecessary fingers                                 • Oversized hands
+
+ • Incorrect head proportions                          • Inconsistent character geometry
+
+ • Variable stroke thickness                           • Unwanted outlines
+
+ • Additional facial features                          • Unnecessary textures
+
+ • Unwanted gradients                                  • Excessive shading
+
+ • Unnecessary shadows                                 • Unwanted 3D depth
+
+ • Character identity drift                            • Limb duplication
+
+ • Missing limbs                                       • Unintended morphing
+
+ • Flickering                                          • Inconsistent scale
+
+ • Unwanted camera movement                            • Inaccurate motion timing
+
+ • Background inconsistencies                          • Unnecessary visual embellishments
+Customize the negative prompt according to the actual reference video.
+
+Deliverable 14 — Reconstruction and Validation Checklist
+Create a comprehensive checklist that can be used to compare a newly generated animation
+against the original reference.
+Include measurable evaluation criteria for character similarity, geometric accuracy, silhouette
+accuracy, limb thickness accuracy, color accuracy, facial accuracy, motion accuracy, timing
+accuracy, camera accuracy, background accuracy, lighting accuracy, temporal consistency, and
+overall visual similarity.
+Where technically possible, recommend objective comparison methods such as the following.
+
+ • Structural Similarity Index Measure (SSIM)          • Peak Signal-to-Noise Ratio (PSNR)
+
+ • Learned Perceptual Image Patch Similarity (LPIPS)   • Optical flow comparison
+
+ • Pose landmark comparison                            • Silhouette intersection-over-union
+
+
+
+                                                                                               14
+MASTER PROMPT         /   FORENSIC VIDEO ANALYSIS
+
+
+ • Pixel difference mapping                            • Color difference measurements using Delta E
+
+ • Motion trajectory error                             • Frame timing deviation
+Explain the limitations of each measurement and identify which metrics are most relevant to this
+particular animation.
+
+21. Mandatory Analysis Rules
+You must strictly follow these instructions throughout the investigation.
+1. Do not provide a superficial or generalized analysis.
+2. Do not intentionally skip frames.
+3. Do not overlook small or seemingly insignificant details.
+4. Do not invent measurements or unsupported visual characteristics.
+5. Do not assume that symmetrical components are identical without examining them.
+6. Do not automatically correct unusual anatomy or animation imperfections.
+7. Do not introduce realism where the original design is intentionally simplified.
+8. Do not replace measurable observations with vague descriptions.
+9. Do not overlook the extremely thin stick-man arms and legs.
+10. Do not ignore secondary movements or background activity.
+11. Do not claim to have inspected frames that you could not access.
+12. Do not present estimated production techniques as confirmed facts.
+13. Do not sacrifice accuracy for brevity.
+14. Maintain consistent character and object identifiers throughout the analysis.
+15. Quantify every observable property wherever technically possible.
+16. Clearly identify all limitations, uncertainties, and inaccessible information.
+17. Distinguish intentional animation characteristics from compression and rendering artifacts.
+18. Preserve the original artistic simplicity and visual identity.
+19. Cross-check measurements across multiple frames.
+20. Conduct a final independent review of your findings to identify omissions and inconsistencies.
+
+Evidence labels
+[MEASURED] — Directly measured from accessible video data.
+[OBSERVED] — Clearly visible in the reference.
+[ESTIMATED] — Approximated from available visual evidence.
+[INFERRED] — A probable explanation based on technical expertise.
+[UNVERIFIABLE] — Cannot be reliably established from the available material.
+
+22. Analysis Execution Protocol
+Perform the investigation in multiple systematic passes.
+
+ Pass        Primary focus
+
+ 01          Video metadata and technical inspection
+
+ 02          Scene segmentation and overall visual style
+
+
+
+
+                                                                                                       15
+MASTER PROMPT        /   FORENSIC VIDEO ANALYSIS
+
+
+ Pass       Primary focus
+
+ 03         Character identification and construction
+
+ 04         Thin stick-man limbs and joint mechanics
+
+ 05         Facial features and expressions
+
+ 06         Pixel-level geometry and color measurements
+
+ 07         Frame-by-frame motion tracking
+
+ 08         Animation timing and interpolation
+
+ 09         Camera movement and cinematography
+
+ 10         Lighting, shadows, and rendering
+
+ 11         Backgrounds, objects, and interactions
+
+ 12         Micro-movements and hidden details
+
+ 13         Rigging and construction logic
+
+ 14         Audio synchronization
+
+ 15         Cross-validation and consistency verification
+
+ 16         Reconstruction specifications and generation prompts
+
+If the video is too long to process in a single operation, divide it into manageable sequential frame
+ranges while maintaining continuity between batches.
+Maintain a processing record showing the following.
+
+ • Total number of original frames                      • Number of frames successfully examined
+
+ • Frame ranges completed                               • Frame ranges remaining
+
+ • Frames that were inaccessible                        • Measurements completed
+
+ • Outstanding uncertainties
+Continue until all accessible frames have been examined.
+If direct frame extraction, pixel inspection, motion tracking, or other required capabilities are
+unavailable, explicitly disclose the limitation before presenting conclusions. Never simulate the
+completion of an analysis that was not performed.
+
+23. Final Quality Standard
+The final analysis must function as a complete visual DNA document, character design bible,
+animation engineering specification, and production-ready reconstruction manual.
+An independent professional should be able to use the documentation to understand the
+following.
+
+ • Exactly how each character looks.                    • Exactly how each character is constructed.
+
+ • Exactly how each body component moves.               • Exactly how the thin stick-man arms and legs are
+                                                        designed.
+
+ • Exactly how the characters express emotions.         • Exactly how objects move and interact.
+
+ • Exactly how the camera behaves.                      • Exactly how every scene is composed.
+
+ • Exactly how the animation is timed.                  • Exactly how the overall visual style is achieved.
+Where exact information cannot be recovered, provide the closest evidence-supported
+reconstruction and clearly communicate the remaining uncertainty.
+
+
+
+
+                                                                                                              16
+MASTER PROMPT       /   FORENSIC VIDEO ANALYSIS
+
+
+Treat every pixel as potentially significant, every frame as evidence, every movement as
+measurable, and every design decision as a characteristic worth investigating.
+Your ultimate goal is to extract the complete visual and behavioral identity of the reference video
+with the highest technically achievable fidelity.
+Begin the forensic examination of the attached video immediately.
+
+
+
+
+                                                                                                 17
+
